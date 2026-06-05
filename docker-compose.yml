@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  db:
+    # pgvector/pgvector is the official Postgres image with the pgvector
+    # extension pre-installed. :pg16 pins us to Postgres 16.
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: agridocs
+      POSTGRES_PASSWORD: agridocs
+      POSTGRES_DB: agridocs
+    ports:
+      - "5432:5432"
+    volumes:
+      # Named volume keeps data between restarts
+      - pgdata:/var/lib/postgresql/data
+      # schema.sql is auto-run by Postgres on first container start
+      - ./backend/app/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agridocs"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the optimal soil pH range for growing wheat?",
+    "expected": "Wheat grows best in soil with a pH between 6.0 and 7.0. Slightly acidic to neutral soil conditions are preferred for optimal nutrient uptake and yield."
+  },
+  {
+    "question": "How does nitrogen deficiency manifest in maize plants?",
+    "expected": "Nitrogen deficiency in maize causes yellowing (chlorosis) starting from the tips of older lower leaves in a V-shape pattern, stunted growth, and reduced ear size."
+  },
+  {
+    "question": "What is the recommended seed rate for paddy rice cultivation?",
+    "expected": "The recommended seed rate for paddy rice varies by variety and planting method, typically 20-25 kg/ha for transplanted rice and 60-80 kg/ha for direct-seeded rice."
+  },
+  {
+    "question": "How do mycorrhizal fungi benefit crop root systems?",
+    "expected": "Mycorrhizal fungi colonise plant roots and extend the effective root surface area, improving uptake of phosphorus and water, enhancing drought tolerance and overall plant growth."
+  },
+  {
+    "question": "What causes blossom-end rot in tomatoes and how is it prevented?",
+    "expected": "Blossom-end rot is caused by calcium deficiency in developing fruit, often triggered by irregular watering. Prevention involves consistent irrigation and ensuring adequate soil calcium levels."
+  },
+  {
+    "question": "What is crop rotation and why is it important?",
+    "expected": "Crop rotation is the practice of growing different crop species in sequential seasons on the same land. It breaks pest and disease cycles, improves soil fertility and structure, and reduces reliance on chemical inputs."
+  },
+  {
+    "question": "What are the main macronutrients required by crops?",
+    "expected": "The three primary macronutrients are nitrogen (N), phosphorus (P), and potassium (K). Nitrogen promotes vegetative growth, phosphorus supports root development and energy transfer, and potassium regulates water uptake and disease resistance."
+  },
+  {
+    "question": "How does waterlogging affect plant growth?",
+    "expected": "Waterlogging restricts oxygen availability in the root zone, causing anaerobic conditions that inhibit root respiration, nutrient uptake, and can lead to root rot and plant death if prolonged."
+  },
+  {
+    "question": "What is the difference between determinate and indeterminate tomato varieties?",
+    "expected": "Determinate tomatoes set all fruit in a concentrated period and stop growing after flowering, making them suitable for mechanical harvest. Indeterminate varieties continue growing and fruiting throughout the season."
+  },
+  {
+    "question": "How is the leaf area index (LAI) used in agronomy?",
+    "expected": "Leaf Area Index (LAI) measures the total one-sided leaf area per unit ground area. It is used to estimate canopy light interception, predict crop yield potential and schedule irrigation or fertilisation timing."
+  },
+  {
+    "question": "What role does potassium play in crop disease resistance?",
+    "expected": "Potassium strengthens cell walls, regulates stomatal closure, and activates enzymes involved in plant defence. Adequate potassium reduces susceptibility to fungal diseases and improves the crop's tolerance to environmental stress."
+  },
+  {
+    "question": "What is conservation tillage and what are its benefits?",
+    "expected": "Conservation tillage reduces or eliminates soil disturbance compared to conventional ploughing. Benefits include reduced erosion, improved water retention, lower fuel costs, and maintenance of beneficial soil organisms."
+  },
+  {
+    "question": "How does drought stress affect photosynthesis in crops?",
+    "expected": "Drought stress causes stomatal closure to limit water loss, which simultaneously restricts CO2 entry. This reduces the rate of photosynthesis, lowers carbohydrate production, and can lead to premature leaf senescence."
+  },
+  {
+    "question": "What is integrated pest management (IPM)?",
+    "expected": "IPM is a sustainable pest control approach that combines biological, cultural, physical, and chemical methods to keep pest populations below economically damaging levels while minimising risks to humans and the environment."
+  },
+  {
+    "question": "What is the significance of the cation exchange capacity (CEC) of soil?",
+    "expected": "Cation Exchange Capacity measures the soil's ability to hold positively charged nutrient ions such as calcium, magnesium, and potassium. High CEC soils retain nutrients better, reducing leaching losses and fertiliser requirements."
+  },
+  {
+    "question": "How do cover crops improve soil health?",
+    "expected": "Cover crops protect bare soil from erosion, add organic matter when incorporated, fix atmospheric nitrogen (if leguminous), suppress weeds, and improve soil structure and water infiltration."
+  },
+  {
+    "question": "What causes lodging in cereal crops and how can it be prevented?",
+    "expected": "Lodging is the bending or falling of cereal stems, caused by excessive nitrogen, high plant density, and adverse weather. Prevention includes balanced fertilisation, selection of stiff-strawed varieties, and plant-growth regulator applications."
+  },
+  {
+    "question": "What is vernalisation and which crops require it?",
+    "expected": "Vernalisation is the process by which a prolonged cold period triggers or accelerates flowering. Winter wheat, barley, and certain brassicas require vernalisation to transition from vegetative to reproductive growth."
+  },
+  {
+    "question": "How does soil organic matter influence crop productivity?",
+    "expected": "Soil organic matter improves aggregate stability, water-holding capacity, cation exchange capacity, and provides a slow-release nutrient reservoir. Higher organic matter levels correlate with improved crop yields and resilience to drought."
+  },
+  {
+    "question": "What are the main differences between C3 and C4 photosynthesis pathways?",
+    "expected": "C3 plants (e.g. wheat, rice) fix CO2 directly via RuBisCO and are less efficient at high temperatures. C4 plants (e.g. maize, sorghum) pre-concentrate CO2 around RuBisCO, giving higher photosynthetic efficiency under warm, high-light conditions."
+  }
+]

@@ -1,0 +1,29 @@
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# Database — async SQLAlchemy + asyncpg driver
+sqlalchemy[asyncio]>=2.0.0
+asyncpg>=0.29.0
+
+# Pydantic v2 (models + settings)
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# PDF parsing
+pypdf>=4.2.0
+
+# Google Gemini SDK
+google-generativeai>=0.7.0
+
+# Token counting (cl100k_base proxy; avoids depending on OpenAI at runtime)
+tiktoken>=0.7.0
+
+# In-memory TTL cache
+cachetools>=5.3.0
+
+# HTTP client (used by eval harness to call /ask)
+httpx>=0.27.0
+
+# .env loading for standalone scripts
+python-dotenv>=1.0.0
